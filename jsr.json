@@ -1,0 +1,14 @@
+{
+  "name": "@ankurjain/contract-validator-mcp",
+  "version": "1.0.0",
+  "description": "Universal MCP server for validating API contracts between backend and frontend",
+  "exports": "./src/index.ts",
+  "publish": {
+    "include": [
+      "src/**/*.ts",
+      "python/**/*.py",
+      "README.md",
+      "LICENSE"
+    ]
+  }
+}
